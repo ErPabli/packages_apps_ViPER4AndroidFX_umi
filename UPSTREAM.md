@@ -4,55 +4,55 @@
 
 Project: likelikeslike/ViPER4Android
 
-Version: 2.0.5
+Version: 2.1.2
 
 Git tag:
 
-    2.0.5
+    2.1.2
 
 Git commit:
 
-    b72295c45f96d3d84d4a8b858c4898faf5bab0a6
+    99dcea9bb001e9b756659bce1702be92e1234e4a
 
 Official APK SHA-256:
 
-    91bbab68fb2bdbfebca8628ae0202ec737afa01c263e1e638d5bb32a1d12bd0a
+    e53c3b9d6594e74961e66997a1b8b54736dfc0748f283a2ad47a384e8d3d9bae
 
 The APK included in this repository was verified byte-for-byte against
-the official 2.0.5 release asset.
+the official 2.1.2 release asset.
 
 ## DSP
 
 Project: likelikeslike/ViPERFX_RE
 
-Version: 2.0.2
+Version: 2.1.2
 
 Git tag:
 
-    v2.0.2
+    v2.1.2
 
 Git commit:
 
-    306a606f74a1c18f7cdd4d1b63e5829efae430c3
+    997a6e97e65543965fac4c90a91f4ad11bda7ed1
 
 Official release:
 
-    ViPER4Android-RE-v2.0.2.zip
+    ViPER4Android-RE-v2.1.2.zip
 
 Release ZIP SHA-256:
 
-    692153f1bde04e5c022e0eb58af99cecfa133d525fccee5ae7ca9ea11cfac1b6
+    16155702c772c4ba68b2dd0bd8c0b3cc5c0d2811b8e9bf4fca99ebd1343342f3
 
 ARM SHA-256:
 
-    8ec88cdb04e37a2136b3e69b4d17c43bbc0265c12b6c327af96e2f0c12ebe2eb
+    e9a00b7b59d39a6f68ed5925b1ca5d6e2f2d85ef5ebaad27bdfa3118865f8dda
 
 ARM64 SHA-256:
 
-    ceb6493d477eebfdc72a5a00ab086e6aa50bc3edb4f35661e1fb4609d9a1bda0
+    ad0c7978e9076f9f4b2f4a4869e2e9144d56a02b89f013f0885deb7be452177b
 
 Both libraries were verified byte-for-byte against the official
-ViPER4Android-RE v2.0.2 release.
+ViPER4Android-RE v2.1.2 release.
 
 ## Local modifications
 

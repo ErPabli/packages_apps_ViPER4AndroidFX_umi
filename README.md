@@ -4,8 +4,8 @@ AOSP prebuilt integration of ViPER4Android for RisingOS.
 
 ## Versions
 
-- ViPER4Android app: **2.0.5**
-- ViPER4Android-RE driver: **2.0.2**
+- ViPER4Android app: **2.1.2**
+- ViPER4Android-RE driver: **2.1.2**
 - Driver type: **RE / non-AIDL**
 
 ## Upstream application
@@ -16,15 +16,15 @@ Repository:
 
 Tag:
 
-`2.0.5`
+`2.1.2`
 
 Commit:
 
-`b72295c45f96d3d84d4a8b858c4898faf5bab0a6`
+`99dcea9bb001e9b756659bce1702be92e1234e4a`
 
 APK SHA-256:
 
-`91bbab68fb2bdbfebca8628ae0202ec737afa01c263e1e638d5bb32a1d12bd0a`
+`e53c3b9d6594e74961e66997a1b8b54736dfc0748f283a2ad47a384e8d3d9bae`
 
 ## Upstream DSP driver
 
@@ -34,19 +34,19 @@ Repository:
 
 Tag:
 
-`v2.0.2`
+`v2.1.2`
 
 Commit:
 
-`306a606f74a1c18f7cdd4d1b63e5829efae430c3`
+`997a6e97e65543965fac4c90a91f4ad11bda7ed1`
 
 ARM library SHA-256:
 
-`8ec88cdb04e37a2136b3e69b4d17c43bbc0265c12b6c327af96e2f0c12ebe2eb`
+`e9a00b7b59d39a6f68ed5925b1ca5d6e2f2d85ef5ebaad27bdfa3118865f8dda`
 
 ARM64 library SHA-256:
 
-`ceb6493d477eebfdc72a5a00ab086e6aa50bc3edb4f35661e1fb4609d9a1bda0`
+`ad0c7978e9076f9f4b2f4a4869e2e9144d56a02b89f013f0885deb7be452177b`
 
 ## RisingOS integration
 
@@ -61,6 +61,10 @@ This repository only provides the AOSP integration required by the ROM:
 - privileged `MODIFY_AUDIO_ROUTING` allowlist
 
 The experimental ViPER4Android AIDL migration is intentionally not used.
+
+The app and the driver must be updated together. Since 2.1.0 the app sends typed
+parameter values that older drivers reject, so app 2.1.x does not work with
+driver 2.0.x.
 
 ## Device
 
